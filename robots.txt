@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+Disallow: /cargar
+Sitemap: https://atleticosagradocorazon.com.ar/sitemap.xml
